@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Order Form</title>
+
+    <style>
+        h1 {
+            text-align: center;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef3f8;
+            margin: 0;
+            padding: 30px;
+        }
+
+        form {
+            background-color: white;
+            max-width: 500px;
+            margin: 20px auto;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: deeppink;
+            margin-bottom: 25px;
+        }
+
+        label {
+            font-weight: bold;
+            color: #333;
+            display: inline-block;
+            margin-bottom: 8px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="number"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+            font-size: 14px;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        input[type="radio"] {
+            margin-right: 6px;
+            accent-color: #2563eb;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: deeppink;
+            box-shadow: 0 0 5px rgba(37,99,235,0.3);
+        }
+
+        button {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        button[type="submit"] {
+            background-color: deeppink;
+            color: white;
+        }
+
+        button[type="submit"]:hover {
+            background-color: #c71585;
+        }
+
+        button[type="reset"] {
+            background-color: #d1d5db;
+        }
+
+        @media screen and (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            form {
+                padding: 20px;
+            }
+
+            button {
+                width: 100%;
+                margin: 5px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Order Form</h1>
+
+    <form action="mailto:nurulsyuhada1903@gmail.com"
+          method="post" enctype="text/plain">
+
+        <label>Customer Name:</label><br>
+        <input type="text" name="customer_name" required>
+        <br><br>
+
+        <label>Email Address:</label><br>
+        <input type="email" name="email" required>
+        <br><br>
+
+        <label>Select Product:</label><br>
+
+        <select name="product" required>
+            <option value="">--Select Product--</option>
+            <option value="Handbag">Handbag - RM100</option>
+            <option value="Purse">Small Purse - RM40</option>
+            <option value="Tote Bag">Tote Bag - RM38</option>
+            <option value="Sling Bag">Sling Bag - RM45</option>
+        </select>
+
+        <br><br>
+
+        <label>Quantity:</label><br>
+        <input type="number" name="quantity"
+               min="1" max="100" value="1" required>
+
+        <br><br>
+
+        <label>Product Colour:</label><br>
+        <input type="radio" name="colour" value="Pink"> Pink
+        <input type="radio" name="colour" value="Blue"> Blue
+        <input type="radio" name="colour" value="Black"> Black
+
+        <br><br>
+
+        <label>Delivery Method:</label><br>
+        <input type="radio" name="delivery"
+               value="Standard" required> Standard Delivery
+
+        <br>
+
+        <input type="radio" name="delivery"
+               value="Express"> Express Delivery
+
+        <br><br>
+
+        <label>Delivery Address:</label><br>
+        <textarea name="address" rows="4"
+                  placeholder="Enter your address"
+                  required></textarea>
+
+        <br><br>
+
+        <label>Additional Remarks:</label><br>
+        <textarea name="remarks" rows="4"
+                  placeholder="Any Special Request?"></textarea>
+
+        <br><br>
+
+        <button type="submit">Place Order</button>
+        <button type="reset">Clear Form</button>
+
+    </form>
+
+</body>
+</html>
